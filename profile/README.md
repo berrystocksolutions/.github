@@ -8,9 +8,23 @@ We help organizations scope and engineer enterprise MCP integrations, cloud conn
 
 - [Infrastructure MCP Server](https://github.com/berkeleyo/infrastructure-mcp-server): read-only infrastructure discovery and bounded network diagnostics, with [Ansible](https://github.com/berkeleyo/infrastructure-mcp-server/releases/tag/ansible-v0.1.0), [OpenTofu](https://github.com/berkeleyo/infrastructure-mcp-server/tree/main/examples/opentofu) and [Agentgateway](https://github.com/berkeleyo/infrastructure-mcp-server/blob/main/docs/AGENTGATEWAY.md) examples.
 - [Enterprise Integration Engine](https://github.com/berkeleyo/enterprise-integration-engine): governed workflow and integration examples, including synthetic [A2A](https://github.com/berkeleyo/enterprise-integration-engine/tree/main/examples/a2a), [OpenTelemetry](https://github.com/berkeleyo/enterprise-integration-engine/tree/main/examples/observability) and [OPA](https://github.com/berkeleyo/enterprise-integration-engine/tree/main/examples/authorization) demonstrations.
+- [ITSM approval policy example on Artifact Hub](https://artifacthub.io/packages/opa/berrystock-itsm-opa/itsm-approval-example): a standalone OPA policy and tests using synthetic tenant and approval data.
 - [Engineering evidence and limitations](https://berrystocksolutions.co.uk/engineering/): tested examples, reference architectures and their boundaries.
 
 These are independently authored examples, not customer case studies or evidence of vendor partnerships. Offline fixtures and simulated integrations are identified in the project documentation; live integrations require separate validation.
+
+## Try the policy example locally
+
+With the open-source [OPA CLI](https://www.openpolicyagent.org/docs/#running-opa) installed:
+
+```sh
+git clone https://github.com/berkeleyo/enterprise-integration-engine.git
+cd enterprise-integration-engine
+git checkout 9230734d82ddae58db9ea22f391d64e210f00f9e
+opa test examples/authorization -v
+```
+
+The policy does not verify identities or approvals and is not connected to the engine. See its [security boundaries](https://github.com/berkeleyo/enterprise-integration-engine/tree/main/examples/authorization#security-and-deployment-boundaries) before considering production use.
 
 ## Work with us
 
