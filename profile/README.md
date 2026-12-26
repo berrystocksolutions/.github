@@ -16,6 +16,16 @@ For practical walkthroughs, see [read-only MCP security boundaries](https://berr
 
 These are independently authored examples, not customer case studies or evidence of vendor partnerships. Offline fixtures and simulated integrations are identified in the project documentation; live integrations require separate validation.
 
+## Install the infrastructure MCP server
+
+The [PyPI package](https://pypi.org/project/infrastructure-mcp-server/0.1.0/) installs the server and its pinned [multi-vendor automation dependency](https://pypi.org/project/multi-vendor-infrastructure-automation/0.1.0/):
+
+```sh
+python -m pip install 'infrastructure-mcp-server==0.1.0'
+```
+
+For example configuration and the stdio security boundaries, see the [release instructions](https://github.com/berkeleyo/infrastructure-mcp-server/tree/release/pypi-0.1.0#install-and-run). The package is not a hosted service.
+
 ## Try the policy example locally
 
 With the open-source [OPA CLI](https://www.openpolicyagent.org/docs/#running-opa) installed:
