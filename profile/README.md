@@ -12,6 +12,8 @@ We help organizations scope and engineer enterprise MCP integrations, cloud conn
 - [ITSM approval policy example on Artifact Hub](https://artifacthub.io/packages/opa/berrystock-itsm-opa/itsm-approval-example): a standalone OPA policy and tests using synthetic tenant and approval data.
 - [Engineering evidence and limitations](https://berrystocksolutions.co.uk/engineering/): tested examples, reference architectures and their boundaries.
 
+For practical walkthroughs, see [read-only MCP security boundaries](https://berrystocksolutions.co.uk/engineering/read-only-infrastructure-mcp/) and [testing OPA approval policies](https://berrystocksolutions.co.uk/engineering/opa-approval-policy/).
+
 These are independently authored examples, not customer case studies or evidence of vendor partnerships. Offline fixtures and simulated integrations are identified in the project documentation; live integrations require separate validation.
 
 ## Try the policy example locally
