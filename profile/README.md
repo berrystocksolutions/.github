@@ -1,8 +1,8 @@
 # Berrystock Solutions
 
-Independent cloud infrastructure, networking, security and automation consultancy for UK and US teams.
+Berrystock Solutions is an independent UK enterprise cloud, network and security engineering consultancy serving UK, European and North American organisations.
 
-We help organizations scope and engineer enterprise MCP integrations, cloud connectivity, infrastructure diagnostics and governed workflows.
+We support existing technology teams on remote project, fractional and fixed-scope engagements across cloud networking, Cloudflare edge security, AWS/Azure infrastructure and governed enterprise MCP integration.
 
 ## Explore the engineering
 
